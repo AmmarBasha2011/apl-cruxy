@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cruxy للغة APL
 
 مكتبة cruxy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cruxy`.
